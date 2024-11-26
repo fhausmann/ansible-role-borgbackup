@@ -305,4 +305,8 @@ argument_specs:
             required: false
             default: "yes"
             description: Value for the systemd NoNewPrivileges setting.
+      borgmatic_run_as_root:
+        type: bool
+        required: false
+        description: If the variable is set, systemd will run borgmatic using sudo.
 ...
